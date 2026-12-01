@@ -100,8 +100,8 @@ github.com/xmidt-org/clortho v0.5.4 h1:RiI1bImO9oJZhYjth/EHmpF6s3hcj+9p+K9O4stPV
 github.com/xmidt-org/clortho v0.5.4/go.mod h1:u1XLZcwEXOdeZ4OO5FcDnUaKHqt+johRtpzMpHIZx9Y=
 github.com/xmidt-org/eventor v1.0.52 h1:vSYgCfIxFwpGxsAkzbEP8kc3QaPA3ERrgwb9FvH0Z7k=
 github.com/xmidt-org/eventor v1.0.52/go.mod h1:7h3vQdzWfSxq1Icdg5oGAzuYL+efm20UnZIRLyimL+g=
-github.com/xmidt-org/httpaux v0.4.6 h1:EavMWP4BAmk+1VAThMhXW2YdUpfTDbIyydz/mCmZKEI=
-github.com/xmidt-org/httpaux v0.4.6/go.mod h1:t+5YuVNn1vWYVVS30MbdprFEkSL+wWCrJWti+7LP+ls=
+github.com/xmidt-org/httpaux v0.4.7 h1:NLmppVbjdZJ90MdtmMZcu05xour4UhsziL+UHJMjCeQ=
+github.com/xmidt-org/httpaux v0.4.7/go.mod h1:t+5YuVNn1vWYVVS30MbdprFEkSL+wWCrJWti+7LP+ls=
 github.com/xmidt-org/sallust v0.2.10 h1:q5RR3zZ22+FHIGGLNTlARdSqGKYVIQeWL320NybHhxk=
 github.com/xmidt-org/sallust v0.2.10/go.mod h1:SWs5tDl0oyi1bBgvVU8ucxaR1qjPO66ecyLW8/cAzUk=
 github.com/xmidt-org/touchstone v0.1.9 h1:4ziNLcZxmxeVtCtiXhFX2gBovzrPMFyrykvpBJn8OUw=
