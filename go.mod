@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/skeleton instead.
 module github.com/xmidt-org/skeleton
 
 go 1.27.1
